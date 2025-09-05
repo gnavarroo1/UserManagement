@@ -1,0 +1,93 @@
+# .gitignore para proyectos .NET
+
+# Visual Studio / Visual Studio Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Paquetes NuGet
+*.nupkg
+*.snupkg
+project.lock.json
+project.assets.json
+*.nuget.props
+*.nuget.targets
+
+# Configuración de entorno y secretos
+appsettings.*.json
+!appsettings.json
+!appsettings.Example.json
+secrets.json
+.env
+.env.*
+
+# Base de datos
+*.db
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
+*.ndf
+
+# Logs
+*.log
+
+# Resultados de pruebas y cobertura
+TestResults/
+[Cc]overage/
+*.coverage
+*.coveragexml
+*.trx
+*.usertests
+
+# Sistema
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Rider / JetBrains
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea_modules/
+
+# Node/npm (para proyectos con frontend)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python (notebooks, etc)
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Archivos temporales
+*.swp
+*.tmp
+*~
+
+# Publicación
+publish/
+[Pp]ublished/
+
+# Otros
+*.bak
+*.old
+*.orig
+*.rej
+*.patch
+
+# Archivos específicos de cada proyecto
+# Agregar aquí archivos específicos que deban ser ignorados
